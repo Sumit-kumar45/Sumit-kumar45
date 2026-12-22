@@ -19,7 +19,7 @@ BCA graduate (2024) focused on building practical web applications with Python a
 
 ## Featured Projects
 
-### [Antra Dhaba](https://github.com/Sumit-kumar45/antra-dhaba)
+### Antra Dhaba — [Live Website](https://antradhaba.onrender.com)
 A Django-based restaurant ordering and management platform with customer ordering, cart and checkout workflows, authentication, and management features.
 
 ### [Developer Portfolio](https://github.com/Sumit-kumar45/portfolio)
